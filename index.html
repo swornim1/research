@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Relay — authentic human judgment, callable by AI." />
+  <title>Relay — Human judgment, on demand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Relay home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>relay</span>
+      </a>
+
+      <div class="workspace-switcher">
+        <span class="workspace-avatar">AC</span>
+        <span><small>Workspace</small>Acme Labs</span>
+        <span class="chevron">⌄</span>
+      </div>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#overview" data-route="overview"><span class="nav-icon">⌂</span>Overview</a>
+        <a href="#create" data-route="create"><span class="nav-icon">＋</span>New request</a>
+        <a href="#results" data-route="results"><span class="nav-icon">⌁</span>Studies <span class="nav-count">1</span></a>
+        <a href="#people" data-route="people"><span class="nav-icon">♙</span>People</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="demo-reset" id="resetDemo"><span>↻</span> Reset demo</button>
+        <div class="user-card">
+          <span class="user-avatar">NP</span>
+          <span><strong>Niraula</strong><small>Founder</small></span>
+          <span class="dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div id="breadcrumb" class="breadcrumb">Overview</div>
+        <div class="top-actions">
+          <span class="api-status"><i></i> API online</span>
+          <button class="icon-button" aria-label="Notifications">♢<span class="notification-dot"></span></button>
+          <div class="mode-switch" role="group" aria-label="Demo perspective">
+            <button class="active" data-mode="buyer">Buyer</button>
+            <button data-mode="reviewer">Reviewer</button>
+          </div>
+        </div>
+      </header>
+
+      <div id="app" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status"><span>✓</span><p></p></div>
+  <script src="app.js"></script>
+</body>
+</html>
